@@ -1,0 +1,907 @@
+[
+  {
+    "day": 1,
+    "sunrise": "7.03 am",
+    "sunset": "7.15 pm",
+    "moonrise": "8.26 pm",
+    "moonset": "7.55 am",
+    "moonFraction": 0.99,
+    "tides": [
+      {
+        "height": 0.3,
+        "type": "L",
+        "datetime": "2026-07-05T22:03:00.000Z"
+      },
+      {
+        "height": 2.5,
+        "type": "H",
+        "datetime": "2026-07-01T05:09:00.000Z"
+      },
+      {
+        "height": 1.4,
+        "type": "L",
+        "datetime": "2026-07-06T10:11:00.000Z"
+      },
+      {
+        "height": 2.8,
+        "type": "H",
+        "datetime": "2026-07-11T15:52:00.000Z"
+      }
+    ]
+  },
+  {
+    "day": 2,
+    "sunrise": "7.03 am",
+    "sunset": "7.15 pm",
+    "moonrise": "9.13 pm",
+    "moonset": "8.44 am",
+    "moonFraction": 0.97,
+    "tides": [
+      {
+        "height": 0.3,
+        "type": "L",
+        "datetime": "2026-07-05T22:37:00.000Z"
+      },
+      {
+        "height": 2.5,
+        "type": "H",
+        "datetime": "2026-07-01T05:39:00.000Z"
+      },
+      {
+        "height": 1.3,
+        "type": "L",
+        "datetime": "2026-07-06T10:45:00.000Z"
+      }
+    ]
+  },
+  {
+    "day": 3,
+    "sunrise": "7.03 am",
+    "sunset": "7.15 pm",
+    "moonrise": "9.57 pm",
+    "moonset": "9.31 am",
+    "moonFraction": 0.94,
+    "tides": [
+      {
+        "height": 2.9,
+        "type": "H",
+        "datetime": "2026-07-11T16:26:00.000Z"
+      },
+      {
+        "height": 0.3,
+        "type": "L",
+        "datetime": "2026-07-06T23:13:00.000Z"
+      },
+      {
+        "height": 2.5,
+        "type": "H",
+        "datetime": "2026-07-02T06:09:00.000Z"
+      },
+      {
+        "height": 1.3,
+        "type": "L",
+        "datetime": "2026-07-07T11:20:00.000Z"
+      }
+    ]
+  },
+  {
+    "day": 4,
+    "sunrise": "7.04 am",
+    "sunset": "7.15 pm",
+    "moonrise": "10.40 pm",
+    "moonset": "10.15 am",
+    "moonFraction": 0.88,
+    "tides": [
+      {
+        "height": 2.9,
+        "type": "H",
+        "datetime": "2026-06-30T17:01:00.000Z"
+      },
+      {
+        "height": 0.3,
+        "type": "L",
+        "datetime": "2026-07-06T23:46:00.000Z"
+      },
+      {
+        "height": 2.5,
+        "type": "H",
+        "datetime": "2026-07-02T06:39:00.000Z"
+      },
+      {
+        "height": 1.3,
+        "type": "L",
+        "datetime": "2026-07-08T12:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "day": 5,
+    "sunrise": "7.04 am",
+    "sunset": "7.16 pm",
+    "moonrise": "11.22 pm",
+    "moonset": "10.59 am",
+    "moonFraction": 0.81,
+    "tides": [
+      {
+        "height": 2.9,
+        "type": "H",
+        "datetime": "2026-06-30T17:39:00.000Z"
+      },
+      {
+        "height": 0.3,
+        "type": "L",
+        "datetime": "2026-07-08T00:24:00.000Z"
+      },
+      {
+        "height": 2.5,
+        "type": "H",
+        "datetime": "2026-07-03T07:09:00.000Z"
+      },
+      {
+        "height": 1.2,
+        "type": "L",
+        "datetime": "2026-07-08T12:41:00.000Z"
+      }
+    ]
+  },
+  {
+    "day": 6,
+    "sunrise": "7.04 am",
+    "sunset": "7.16 pm",
+    "moonrise": null,
+    "moonset": "11.42 am",
+    "moonFraction": 0.72,
+    "tides": [
+      {
+        "height": 2.8,
+        "type": "H",
+        "datetime": "2026-07-01T18:20:00.000Z"
+      },
+      {
+        "height": 0.4,
+        "type": "L",
+        "datetime": "2026-07-09T01:01:00.000Z"
+      },
+      {
+        "height": 2.5,
+        "type": "H",
+        "datetime": "2026-07-03T07:43:00.000Z"
+      },
+      {
+        "height": 1.1,
+        "type": "L",
+        "datetime": "2026-07-09T13:28:00.000Z"
+      }
+    ]
+  },
+  {
+    "day": 7,
+    "sunrise": "7.04 am",
+    "sunset": "7.16 pm",
+    "moonrise": "12.05 am",
+    "moonset": "12.26 pm",
+    "moonFraction": 0.62,
+    "tides": [
+      {
+        "height": 2.6,
+        "type": "H",
+        "datetime": "2026-07-02T19:07:00.000Z"
+      },
+      {
+        "height": 0.6,
+        "type": "L",
+        "datetime": "2026-07-09T01:43:00.000Z"
+      },
+      {
+        "height": 2.5,
+        "type": "H",
+        "datetime": "2026-07-04T08:20:00.000Z"
+      },
+      {
+        "height": 1,
+        "type": "L",
+        "datetime": "2026-07-10T14:22:00.000Z"
+      }
+    ]
+  },
+  {
+    "day": 8,
+    "sunrise": "7.04 am",
+    "sunset": "7.16 pm",
+    "moonrise": "12.49 am",
+    "moonset": "1.13 pm",
+    "moonFraction": 0.52,
+    "tides": [
+      {
+        "height": 2.4,
+        "type": "H",
+        "datetime": "2026-07-03T20:07:00.000Z"
+      },
+      {
+        "height": 0.8,
+        "type": "L",
+        "datetime": "2026-07-10T02:30:00.000Z"
+      },
+      {
+        "height": 2.5,
+        "type": "H",
+        "datetime": "2026-07-05T09:03:00.000Z"
+      },
+      {
+        "height": 0.9,
+        "type": "L",
+        "datetime": "2026-07-11T15:20:00.000Z"
+      }
+    ]
+  },
+  {
+    "day": 9,
+    "sunrise": "7.04 am",
+    "sunset": "7.16 pm",
+    "moonrise": "1.36 am",
+    "moonset": "2.04 pm",
+    "moonFraction": 0.41,
+    "tides": [
+      {
+        "height": 2.2,
+        "type": "H",
+        "datetime": "2026-07-04T21:28:00.000Z"
+      },
+      {
+        "height": 1.1,
+        "type": "L",
+        "datetime": "2026-07-11T03:24:00.000Z"
+      },
+      {
+        "height": 2.5,
+        "type": "H",
+        "datetime": "2026-07-05T09:54:00.000Z"
+      }
+    ]
+  },
+  {
+    "day": 10,
+    "sunrise": "7.05 am",
+    "sunset": "7.16 pm",
+    "moonrise": "2.28 am",
+    "moonset": "3.00 pm",
+    "moonFraction": 0.3,
+    "tides": [
+      {
+        "height": 0.8,
+        "type": "L",
+        "datetime": "2026-07-11T16:28:00.000Z"
+      },
+      {
+        "height": 2.1,
+        "type": "H",
+        "datetime": "2026-07-06T23:07:00.000Z"
+      },
+      {
+        "height": 1.3,
+        "type": "L",
+        "datetime": "2026-07-12T04:31:00.000Z"
+      },
+      {
+        "height": 2.5,
+        "type": "H",
+        "datetime": "2026-07-06T10:50:00.000Z"
+      }
+    ]
+  },
+  {
+    "day": 11,
+    "sunrise": "7.05 am",
+    "sunset": "7.16 pm",
+    "moonrise": "3.26 am",
+    "moonset": "4.02 pm",
+    "moonFraction": 0.2,
+    "tides": [
+      {
+        "height": 0.6,
+        "type": "L",
+        "datetime": "2026-06-30T17:37:00.000Z"
+      },
+      {
+        "height": 2.2,
+        "type": "H",
+        "datetime": "2026-07-09T01:00:00.000Z"
+      },
+      {
+        "height": 1.5,
+        "type": "L",
+        "datetime": "2026-07-01T05:50:00.000Z"
+      },
+      {
+        "height": 2.6,
+        "type": "H",
+        "datetime": "2026-07-07T11:50:00.000Z"
+      }
+    ]
+  },
+  {
+    "day": 12,
+    "sunrise": "7.05 am",
+    "sunset": "7.17 pm",
+    "moonrise": "4.30 am",
+    "moonset": "5.07 pm",
+    "moonFraction": 0.11,
+    "tides": [
+      {
+        "height": 0.3,
+        "type": "L",
+        "datetime": "2026-07-01T18:43:00.000Z"
+      },
+      {
+        "height": 2.4,
+        "type": "H",
+        "datetime": "2026-07-10T02:20:00.000Z"
+      },
+      {
+        "height": 1.5,
+        "type": "L",
+        "datetime": "2026-07-03T07:03:00.000Z"
+      },
+      {
+        "height": 2.7,
+        "type": "H",
+        "datetime": "2026-07-08T12:50:00.000Z"
+      }
+    ]
+  },
+  {
+    "day": 13,
+    "sunrise": "7.05 am",
+    "sunset": "7.17 pm",
+    "moonrise": "5.36 am",
+    "moonset": "6.14 pm",
+    "moonFraction": 0.05,
+    "tides": [
+      {
+        "height": 0.1,
+        "type": "L",
+        "datetime": "2026-07-02T19:41:00.000Z"
+      },
+      {
+        "height": 2.5,
+        "type": "H",
+        "datetime": "2026-07-11T03:20:00.000Z"
+      },
+      {
+        "height": 1.5,
+        "type": "L",
+        "datetime": "2026-07-04T08:07:00.000Z"
+      },
+      {
+        "height": 2.8,
+        "type": "H",
+        "datetime": "2026-07-09T13:48:00.000Z"
+      }
+    ]
+  },
+  {
+    "day": 14,
+    "sunrise": "7.05 am",
+    "sunset": "7.17 pm",
+    "moonrise": "6.43 am",
+    "moonset": "7.19 pm",
+    "moonFraction": 0.01,
+    "tides": [
+      {
+        "height": 0,
+        "type": "L",
+        "datetime": "2026-07-03T20:35:00.000Z"
+      },
+      {
+        "height": 2.7,
+        "type": "H",
+        "datetime": "2026-07-12T04:11:00.000Z"
+      },
+      {
+        "height": 1.5,
+        "type": "L",
+        "datetime": "2026-07-05T09:00:00.000Z"
+      },
+      {
+        "height": 3,
+        "type": "H",
+        "datetime": "2026-07-10T14:43:00.000Z"
+      }
+    ]
+  },
+  {
+    "day": 15,
+    "sunrise": "7.05 am",
+    "sunset": "7.17 pm",
+    "moonrise": "7.46 am",
+    "moonset": "8.19 pm",
+    "moonFraction": 0,
+    "tides": [
+      {
+        "height": 0.1,
+        "type": "L",
+        "datetime": "2026-07-04T21:30:00.000Z"
+      },
+      {
+        "height": 2.7,
+        "type": "H",
+        "datetime": "2026-07-12T04:58:00.000Z"
+      },
+      {
+        "height": 1.4,
+        "type": "L",
+        "datetime": "2026-07-05T09:48:00.000Z"
+      },
+      {
+        "height": 3.1,
+        "type": "H",
+        "datetime": "2026-07-11T15:31:00.000Z"
+      }
+    ]
+  },
+  {
+    "day": 16,
+    "sunrise": "7.05 am",
+    "sunset": "7.17 pm",
+    "moonrise": "8.44 am",
+    "moonset": "9.13 pm",
+    "moonFraction": 0.02,
+    "tides": [
+      {
+        "height": 0.1,
+        "type": "L",
+        "datetime": "2026-07-05T22:22:00.000Z"
+      },
+      {
+        "height": 2.7,
+        "type": "H",
+        "datetime": "2026-07-01T05:39:00.000Z"
+      },
+      {
+        "height": 1.4,
+        "type": "L",
+        "datetime": "2026-07-06T10:35:00.000Z"
+      }
+    ]
+  },
+  {
+    "day": 17,
+    "sunrise": "7.06 am",
+    "sunset": "7.17 pm",
+    "moonrise": "9.37 am",
+    "moonset": "10.02 pm",
+    "moonFraction": 0.07,
+    "tides": [
+      {
+        "height": 3.2,
+        "type": "H",
+        "datetime": "2026-07-11T16:20:00.000Z"
+      },
+      {
+        "height": 0,
+        "type": "L",
+        "datetime": "2026-07-06T23:15:00.000Z"
+      },
+      {
+        "height": 2.7,
+        "type": "H",
+        "datetime": "2026-07-02T06:13:00.000Z"
+      },
+      {
+        "height": 1.3,
+        "type": "L",
+        "datetime": "2026-07-07T11:18:00.000Z"
+      }
+    ]
+  },
+  {
+    "day": 18,
+    "sunrise": "7.06 am",
+    "sunset": "7.17 pm",
+    "moonrise": "10.25 am",
+    "moonset": "10.47 pm",
+    "moonFraction": 0.14,
+    "tides": [
+      {
+        "height": 3.1,
+        "type": "H",
+        "datetime": "2026-06-30T17:09:00.000Z"
+      },
+      {
+        "height": 0.2,
+        "type": "L",
+        "datetime": "2026-07-08T00:01:00.000Z"
+      },
+      {
+        "height": 2.7,
+        "type": "H",
+        "datetime": "2026-07-02T06:45:00.000Z"
+      },
+      {
+        "height": 1.2,
+        "type": "L",
+        "datetime": "2026-07-08T12:01:00.000Z"
+      }
+    ]
+  },
+  {
+    "day": 19,
+    "sunrise": "7.06 am",
+    "sunset": "7.17 pm",
+    "moonrise": "11.11 am",
+    "moonset": "11.31 pm",
+    "moonFraction": 0.23,
+    "tides": [
+      {
+        "height": 3,
+        "type": "H",
+        "datetime": "2026-06-30T17:56:00.000Z"
+      },
+      {
+        "height": 0.4,
+        "type": "L",
+        "datetime": "2026-07-08T00:45:00.000Z"
+      },
+      {
+        "height": 2.7,
+        "type": "H",
+        "datetime": "2026-07-03T07:11:00.000Z"
+      },
+      {
+        "height": 1.1,
+        "type": "L",
+        "datetime": "2026-07-08T12:46:00.000Z"
+      }
+    ]
+  },
+  {
+    "day": 20,
+    "sunrise": "7.06 am",
+    "sunset": "7.17 pm",
+    "moonrise": "11.55 am",
+    "moonset": null,
+    "moonFraction": 0.32,
+    "tides": [
+      {
+        "height": 2.8,
+        "type": "H",
+        "datetime": "2026-07-01T18:45:00.000Z"
+      },
+      {
+        "height": 0.6,
+        "type": "L",
+        "datetime": "2026-07-09T01:22:00.000Z"
+      },
+      {
+        "height": 2.6,
+        "type": "H",
+        "datetime": "2026-07-03T07:39:00.000Z"
+      },
+      {
+        "height": 1,
+        "type": "L",
+        "datetime": "2026-07-09T13:33:00.000Z"
+      }
+    ]
+  },
+  {
+    "day": 21,
+    "sunrise": "7.06 am",
+    "sunset": "7.17 pm",
+    "moonrise": "12.39 pm",
+    "moonset": "12.14 am",
+    "moonFraction": 0.42,
+    "tides": [
+      {
+        "height": 2.6,
+        "type": "H",
+        "datetime": "2026-07-02T19:39:00.000Z"
+      },
+      {
+        "height": 0.9,
+        "type": "L",
+        "datetime": "2026-07-09T01:58:00.000Z"
+      },
+      {
+        "height": 2.6,
+        "type": "H",
+        "datetime": "2026-07-04T08:09:00.000Z"
+      },
+      {
+        "height": 1,
+        "type": "L",
+        "datetime": "2026-07-10T14:28:00.000Z"
+      }
+    ]
+  },
+  {
+    "day": 22,
+    "sunrise": "7.06 am",
+    "sunset": "7.17 pm",
+    "moonrise": "1.24 pm",
+    "moonset": "12.57 am",
+    "moonFraction": 0.52,
+    "tides": [
+      {
+        "height": 2.3,
+        "type": "H",
+        "datetime": "2026-07-03T20:39:00.000Z"
+      },
+      {
+        "height": 1.2,
+        "type": "L",
+        "datetime": "2026-07-10T02:37:00.000Z"
+      },
+      {
+        "height": 2.5,
+        "type": "H",
+        "datetime": "2026-07-04T08:45:00.000Z"
+      },
+      {
+        "height": 0.9,
+        "type": "L",
+        "datetime": "2026-07-11T15:37:00.000Z"
+      }
+    ]
+  },
+  {
+    "day": 23,
+    "sunrise": "7.06 am",
+    "sunset": "7.17 pm",
+    "moonrise": "2.10 pm",
+    "moonset": "1.42 am",
+    "moonFraction": 0.62,
+    "tides": [
+      {
+        "height": 2,
+        "type": "H",
+        "datetime": "2026-07-04T21:58:00.000Z"
+      },
+      {
+        "height": 1.4,
+        "type": "L",
+        "datetime": "2026-07-11T03:26:00.000Z"
+      },
+      {
+        "height": 2.4,
+        "type": "H",
+        "datetime": "2026-07-05T09:30:00.000Z"
+      }
+    ]
+  },
+  {
+    "day": 24,
+    "sunrise": "7.06 am",
+    "sunset": "7.17 pm",
+    "moonrise": "2.59 pm",
+    "moonset": "2.28 am",
+    "moonFraction": 0.71,
+    "tides": [
+      {
+        "height": 0.9,
+        "type": "L",
+        "datetime": "2026-07-11T16:54:00.000Z"
+      },
+      {
+        "height": 1.9,
+        "type": "L",
+        "datetime": "2026-07-08T00:15:00.000Z"
+      },
+      {
+        "height": 1.6,
+        "type": "L",
+        "datetime": "2026-07-12T04:46:00.000Z"
+      },
+      {
+        "height": 2.3,
+        "type": "H",
+        "datetime": "2026-07-06T10:30:00.000Z"
+      }
+    ]
+  },
+  {
+    "day": 25,
+    "sunrise": "7.06 am",
+    "sunset": "7.17 pm",
+    "moonrise": "3.50 pm",
+    "moonset": "3.17 am",
+    "moonFraction": 0.79,
+    "tides": [
+      {
+        "height": 0.7,
+        "type": "L",
+        "datetime": "2026-07-01T18:07:00.000Z"
+      },
+      {
+        "height": 2,
+        "type": "H",
+        "datetime": "2026-07-09T01:54:00.000Z"
+      },
+      {
+        "height": 1.7,
+        "type": "L",
+        "datetime": "2026-07-02T06:13:00.000Z"
+      },
+      {
+        "height": 2.3,
+        "type": "H",
+        "datetime": "2026-07-07T11:54:00.000Z"
+      }
+    ]
+  },
+  {
+    "day": 26,
+    "sunrise": "7.06 am",
+    "sunset": "7.17 pm",
+    "moonrise": "4.41 pm",
+    "moonset": "4.08 am",
+    "moonFraction": 0.86,
+    "tides": [
+      {
+        "height": 0.6,
+        "type": "L",
+        "datetime": "2026-07-02T19:11:00.000Z"
+      },
+      {
+        "height": 2.1,
+        "type": "H",
+        "datetime": "2026-07-10T02:45:00.000Z"
+      },
+      {
+        "height": 1.6,
+        "type": "L",
+        "datetime": "2026-07-03T07:24:00.000Z"
+      },
+      {
+        "height": 2.4,
+        "type": "H",
+        "datetime": "2026-07-09T13:09:00.000Z"
+      }
+    ]
+  },
+  {
+    "day": 27,
+    "sunrise": "7.06 am",
+    "sunset": "7.17 pm",
+    "moonrise": "5.32 pm",
+    "moonset": "5.00 am",
+    "moonFraction": 0.92,
+    "tides": [
+      {
+        "height": 0.5,
+        "type": "L",
+        "datetime": "2026-07-03T20:01:00.000Z"
+      },
+      {
+        "height": 2.3,
+        "type": "H",
+        "datetime": "2026-07-11T03:18:00.000Z"
+      },
+      {
+        "height": 1.5,
+        "type": "L",
+        "datetime": "2026-07-04T08:13:00.000Z"
+      },
+      {
+        "height": 2.5,
+        "type": "H",
+        "datetime": "2026-07-09T13:56:00.000Z"
+      }
+    ]
+  },
+  {
+    "day": 28,
+    "sunrise": "7.06 am",
+    "sunset": "7.17 pm",
+    "moonrise": "6.22 pm",
+    "moonset": "5.51 am",
+    "moonFraction": 0.96,
+    "tides": [
+      {
+        "height": 0.4,
+        "type": "L",
+        "datetime": "2026-07-03T20:43:00.000Z"
+      },
+      {
+        "height": 2.4,
+        "type": "H",
+        "datetime": "2026-07-11T03:48:00.000Z"
+      },
+      {
+        "height": 1.4,
+        "type": "L",
+        "datetime": "2026-07-04T08:48:00.000Z"
+      },
+      {
+        "height": 2.6,
+        "type": "H",
+        "datetime": "2026-07-10T14:33:00.000Z"
+      }
+    ]
+  },
+  {
+    "day": 29,
+    "sunrise": "7.06 am",
+    "sunset": "7.17 pm",
+    "moonrise": "7.10 pm",
+    "moonset": "6.41 am",
+    "moonFraction": 0.99,
+    "tides": [
+      {
+        "height": 0.3,
+        "type": "L",
+        "datetime": "2026-07-04T21:18:00.000Z"
+      },
+      {
+        "height": 2.5,
+        "type": "H",
+        "datetime": "2026-07-12T04:18:00.000Z"
+      },
+      {
+        "height": 1.3,
+        "type": "L",
+        "datetime": "2026-07-05T09:22:00.000Z"
+      },
+      {
+        "height": 2.8,
+        "type": "H",
+        "datetime": "2026-07-11T15:07:00.000Z"
+      }
+    ]
+  },
+  {
+    "day": 30,
+    "sunrise": "7.06 am",
+    "sunset": "7.17 pm",
+    "moonrise": "7.56 pm",
+    "moonset": "7.28 am",
+    "moonFraction": 1,
+    "tides": [
+      {
+        "height": 0.3,
+        "type": "L",
+        "datetime": "2026-07-04T21:50:00.000Z"
+      },
+      {
+        "height": 2.5,
+        "type": "H",
+        "datetime": "2026-07-12T04:45:00.000Z"
+      },
+      {
+        "height": 1.3,
+        "type": "L",
+        "datetime": "2026-07-05T09:52:00.000Z"
+      },
+      {
+        "height": 2.9,
+        "type": "H",
+        "datetime": "2026-07-11T15:37:00.000Z"
+      }
+    ]
+  },
+  {
+    "day": 31,
+    "sunrise": "7.06 am",
+    "sunset": "7.17 pm",
+    "moonrise": "8.39 pm",
+    "moonset": "8.14 am",
+    "moonFraction": 0.99,
+    "tides": [
+      {
+        "height": 0.3,
+        "type": "L",
+        "datetime": "2026-07-05T22:22:00.000Z"
+      },
+      {
+        "height": 2.6,
+        "type": "H",
+        "datetime": "2026-07-01T05:07:00.000Z"
+      },
+      {
+        "height": 1.2,
+        "type": "L",
+        "datetime": "2026-07-06T10:26:00.000Z"
+      }
+    ]
+  }
+]
